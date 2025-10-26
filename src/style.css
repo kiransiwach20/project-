@@ -1,0 +1,44 @@
+#box{
+    height: 200px;
+    width:25%;
+    margin:4%;
+    float:left;
+    border:1px solid black;
+}
+img{
+    height: 10%;
+    width: 10%;
+
+}
+span{
+    font-size: 20px;
+    color: rgb(1, 4, 31);
+    margin: 5px;
+}
+#tittle{
+    font-size: 22px;
+    color: red;
+    margin: 5px;
+}
+#row{
+    text-align: center;
+    font-size: 43px;
+}
+
+td{
+    padding: 4px 8px;
+    text-align: center;
+    white-space: nowrap;
+}
+button{
+    background-color: #3498db;
+    border: none;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin: 5px 5px 5px 0;
+    cursor: pointer;
+}
+button:hover{
+    background-color: #2980b9;
+}
